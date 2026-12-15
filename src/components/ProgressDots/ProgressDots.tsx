@@ -7,7 +7,7 @@ type ProgressDotsProps = {
 };
 
 function ProgressDots({ total, currentIndex }: ProgressDotsProps) {
-  const completedCount = Math.min(currentIndex, total); // steps before current are "done"
+  const completedCount = Math.min(currentIndex, total);
   const ariaNow = Math.min(currentIndex + 1, total);
 
   return (
