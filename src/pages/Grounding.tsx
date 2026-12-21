@@ -1,4 +1,4 @@
-import GroundingChecklist from "../components/GroundingChecklist/GroundingChecklist";
+import GroundingChecklist from "../features/grounding/components/GroundingChecklist/GroundingChecklist";
 
 export default function Grounding() {
   return (

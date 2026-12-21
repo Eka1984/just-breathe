@@ -1,5 +1,5 @@
 import styles from "./Breathing.module.css";
-import BreathingCircle from "../../components/BreathingCircle/BreathingCircle";
+import BreathingCircle from "../../features/breathing/components/BreathingCircle/BreathingCircle";
 import ExerciseIntro from "../../components/ExerciseIntro/ExerciseIntro";
 import { FiPlay } from "react-icons/fi";
 import { FiPause } from "react-icons/fi";

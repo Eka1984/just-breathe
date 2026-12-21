@@ -1,11 +1,14 @@
 import { useReducer } from "react";
 import styles from "./GroundingChecklist.module.css";
-import { groundingSteps } from "../groundingSteps";
-import { groundingReducer, initialGroundingState } from "../groundingReducer";
+import { groundingSteps } from "../../groundingSteps";
+import {
+  groundingReducer,
+  initialGroundingState,
+} from "../../groundingReducer";
 import ProgressDots from "../ProgressDots/ProgressDots";
 import GroundingCard from "../GroundingCard/GroundingCard";
 import { VscDebugRestart } from "react-icons/vsc";
-import ExerciseIntro from "../ExerciseIntro/ExerciseIntro";
+import ExerciseIntro from "../../../../components/ExerciseIntro/ExerciseIntro";
 
 function GroundingChecklist() {
   const [state, dispatch] = useReducer(groundingReducer, initialGroundingState);

@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import styles from "./GroundingCard.module.css";
-import type { GroundingStep } from "../groundingSteps";
+import type { GroundingStep } from "../../groundingSteps";
 
 type GroundingCardProps = {
   step: GroundingStep;

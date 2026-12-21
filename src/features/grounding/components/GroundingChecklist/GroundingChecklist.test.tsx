@@ -5,7 +5,7 @@ import { describe, it, expect, afterEach } from "vitest";
 import "@testing-library/jest-dom/vitest";
 import userEvent from "@testing-library/user-event";
 
-import { groundingSteps } from "../groundingSteps";
+import { groundingSteps } from "../../groundingSteps";
 import GroundingChecklist from "./GroundingChecklist";
 
 afterEach(() => {

@@ -7,7 +7,7 @@ import userEvent from "@testing-library/user-event";
 import { vi } from "vitest";
 
 import GroundingCard from "./GroundingCard";
-import { groundingSteps } from "../groundingSteps";
+import { groundingSteps } from "../../groundingSteps";
 
 afterEach(() => {
   cleanup();
