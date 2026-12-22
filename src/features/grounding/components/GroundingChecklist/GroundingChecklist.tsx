@@ -29,7 +29,7 @@ function GroundingChecklist() {
         title="Well done!"
         description="You’ve completed the grounding exercise. Take a moment to notice how you feel now."
         onClick={() => dispatch({ type: "RESTART" })}
-        buttonText="Start Over"
+        buttonText="Try again"
       />
     );
   }
@@ -48,7 +48,7 @@ function GroundingChecklist() {
         className={styles.secondary}
         onClick={() => dispatch({ type: "RESET" })}
       >
-        <VscDebugRestart /> Start Over
+        <VscDebugRestart /> Back to start
       </button>
     </div>
   );
